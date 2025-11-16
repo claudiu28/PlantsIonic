@@ -1,0 +1,107 @@
+.loading-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    min-height: 200px;
+}
+
+.error-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+}
+
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.empty-state h2 {
+    margin-bottom: 8px;
+    color: var(--ion-color-medium);
+}
+
+.empty-state p {
+    color: var(--ion-color-medium-shade);
+}
+
+.watering-info {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+    font-size: 0.9em;
+    color: var(--ion-color-medium);
+}
+
+.watering-info ion-icon {
+    font-size: 16px;
+}
+
+.plant-image {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 16px;
+}
+
+.connection-modal {
+    --width: auto;
+    --height: auto;
+    --border-radius: 16px;
+    --backdrop-opacity: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.connection-card {
+    padding: 20px;
+    border-radius: 16px;
+    background: #2a2a2a;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    color: white;
+}
+
+.connection-card h3 {
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.connection-card ion-chip {
+    margin-top: 6px;
+    padding: 6px 10px;
+    font-size: 0.9rem;
+}
+
+.toolbar-centered {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8px;
+    width: 100%;
+    position: relative;
+}
+
+.toolbar-title {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--ion-color-light);
+    flex-shrink: 0;
+}
+
+ion-button {
+    flex-shrink: 0;
+    --padding-start: 0;
+    --padding-end: 0;
+}

@@ -1,0 +1,89 @@
+############################
+# Node.js (general)
+############################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Coverage & reports
+coverage/
+.nyc_output/
+report/
+reports/
+
+# Build output (generic)
+dist/
+build/
+tmp/
+temp/
+
+############################
+# Env & config
+############################
+.env
+.env.*
+!.env.example
+*.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+############################
+# Ionic / Angular / Capacitor
+############################
+
+# Ionic build
+www/
+.sourcemaps/
+.ionic/
+
+# Capacitor native platforms (de obicei regenerate la build)
+android/
+ios/
+
+# Cordova (dacă îl folosești)
+platforms/
+plugins/
+merges/
+
+# Angular specific (dacă Ionic e cu Angular)
+.angular/
+*.tgz
+
+############################
+# Express / Backend specific
+############################
+
+# Compiled sources (dacă folosești TypeScript sau Babel)
+lib/
+lib-cov/
+*.tsbuildinfo
+
+# PIDs
+pids
+*.pid
+*.seed
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Debug
+.debug/
